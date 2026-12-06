@@ -1,6 +1,6 @@
 ---
 layout: post
-date: 2026-12-06 20:00:00 +0100
+date: 2026-12-06 12:00:00 +0100
 title: "Fabrica mea de clipuri care merge singură"
 descriere: "Cum am făcut ca toate conturile mele de YouTube, TikTok, Instagram și Facebook să primească clipuri noi în fiecare zi, fără să apăs eu pe nimic."
 eticheta: "Automatizare"
