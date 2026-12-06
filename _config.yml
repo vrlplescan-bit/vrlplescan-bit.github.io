@@ -1,0 +1,16 @@
+title: "Atelierul lui Viorel"
+description: "Ce construiesc cu calculatorul: automatizări, site-uri, clipuri — și cum le-am făcut."
+author: "Viorel Pleșcan"
+lang: ro
+url: "https://vrlplescan-bit.github.io"
+baseurl: ""
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-feed
+exclude:
+  - ciorne
+  - GHID-GIT.md
+  - README.md

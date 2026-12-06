@@ -1,0 +1,64 @@
+:root{
+  --hartie:#f6f1e7; --hartie2:#efe7d8; --cerneala:#231d17; --gri:#6d6256; --linie:#ddd2bf;
+  --accent:#a0522d; --accent2:#7a3d20; --cod:#2b2520;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",-apple-system,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--hartie);color:var(--cerneala);font:17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent2)}
+main{max-width:860px;margin:0 auto;padding:0 24px}
+
+.sus{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;max-width:860px;margin:0 auto;padding:22px 24px;border-bottom:1px solid var(--linie)}
+.marca{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:600;font-size:20px;color:var(--cerneala);text-decoration:none}
+.semn{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--hartie);font-size:17px}
+.sus nav{display:flex;gap:20px}
+.sus nav a{color:var(--gri);text-decoration:none;font-size:15px;font-weight:500}
+.sus nav a:hover{color:var(--accent)}
+
+.erou{padding:72px 0 40px}
+.supra{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent);margin:0 0 14px}
+.erou h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,6vw,54px);line-height:1.08;margin:0 0 20px;letter-spacing:-.01em}
+.erou h1 em{font-weight:400;color:var(--gri)}
+.intro{font-size:19px;color:var(--gri);max-width:620px;margin:0}
+
+.bloc{padding:36px 0}
+.titlu-bloc{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 18px;padding-bottom:10px;border-bottom:2px solid var(--cerneala)}
+.lista{list-style:none;margin:0;padding:0}
+.rand{display:grid;grid-template-columns:140px 1fr auto;gap:18px;align-items:baseline;padding:18px 4px;border-bottom:1px solid var(--linie);text-decoration:none;color:inherit;transition:background .2s}
+.rand:hover{background:var(--hartie2)}
+.rand .data{color:var(--gri);font-size:14px}
+.rand .text strong{display:block;font-family:var(--serif);font-weight:600;font-size:21px;line-height:1.3}
+.rand .text span{display:block;color:var(--gri);font-size:15px;margin-top:4px}
+.eticheta{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid currentColor;border-radius:99px;padding:2px 10px;white-space:nowrap}
+
+.grila{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:6px;padding:22px;background:#fffaf2;border:1px solid var(--linie);border-radius:14px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(60,40,20,.09)}
+.card .ico{font-size:26px}
+.card strong{font-family:var(--serif);font-size:19px}
+.card span:last-child{color:var(--gri);font-size:15px}
+
+.articol{padding:56px 0 24px;max-width:700px;margin:0 auto}
+.articol .meta{color:var(--gri);font-size:14px;margin:0 0 10px}
+.articol h1{font-family:var(--serif);font-weight:600;font-size:clamp(32px,5vw,46px);line-height:1.12;margin:0 0 16px}
+.sapou{font-size:20px;color:var(--gri);margin:0 0 32px}
+.continut h2{font-family:var(--serif);font-weight:600;font-size:27px;margin:44px 0 12px}
+.continut h3{font-size:19px;margin:30px 0 8px}
+.continut img,.continut svg{max-width:100%;height:auto}
+.continut blockquote{margin:24px 0;padding:6px 20px;border-left:3px solid var(--accent);color:var(--gri);font-style:italic}
+.continut code{font-size:.88em;background:var(--hartie2);padding:2px 6px;border-radius:5px}
+.continut pre{background:var(--cod);color:#f3ead9;padding:18px 20px;border-radius:12px;overflow:auto;font-size:14px;line-height:1.55}
+.continut pre code{background:none;padding:0;color:inherit}
+.continut table{border-collapse:collapse;width:100%;font-size:15px;margin:20px 0}
+.continut th,.continut td{border-bottom:1px solid var(--linie);padding:9px 10px;text-align:left}
+.continut th{font-weight:600}
+.inapoi{margin-top:48px}
+
+.jos{max-width:860px;margin:40px auto 0;padding:28px 24px 44px;border-top:1px solid var(--linie);color:var(--gri);font-size:14px}
+
+@media (max-width:640px){
+  .rand{grid-template-columns:1fr;gap:4px}
+  .rand .eticheta{justify-self:start;margin-top:6px}
+  .erou{padding:48px 0 28px}
+}

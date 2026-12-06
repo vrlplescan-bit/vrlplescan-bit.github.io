@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{% assign luni = "ianuarie,februarie,martie,aprilie,mai,iunie,iulie,august,septembrie,octombrie,noiembrie,decembrie" | split: "," %}
+<section class="erou">
+  <p class="supra">Jurnal de atelier</p>
+  <h1>Construiesc lucruri cu calculatorul<br><em>și scriu aici cum le-am făcut.</em></h1>
+  <p class="intro">Automatizări care fac clipuri singure, site-uri, aplicații mici pentru mine. Nu sunt programator de meserie — învăț din mers și notez ce merge.</p>
+</section>
+
+<section id="articole" class="bloc">
+  <h2 class="titlu-bloc">Articole</h2>
+  <ul class="lista">
+  {% for post in site.posts %}
+    {% assign m = post.date | date: "%-m" | minus: 1 %}
+    <li>
+      <a class="rand" href="{{ post.url | relative_url }}">
+        <span class="data">{{ post.date | date: "%-d" }} {{ luni[m] }} {{ post.date | date: "%Y" }}</span>
+        <span class="text"><strong>{{ post.title }}</strong>{% if post.descriere %}<span>{{ post.descriere }}</span>{% endif %}</span>
+        {% if post.eticheta %}<span class="eticheta">{{ post.eticheta }}</span>{% endif %}
+      </a>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section id="proiecte" class="bloc">
+  <h2 class="titlu-bloc">Proiecte online</h2>
+  <div class="grila">
+    <a class="card" href="https://vrlplescan-bit.github.io/plescan-photo/"><span class="ico">📷</span><strong>Pleșcan Viorel — Photography</strong><span>Site-ul meu de fotograf: 19 ședințe foto, recenzii și programări.</span></a>
+    <a class="card" href="https://vrlplescan-bit.github.io/fitjurnal/"><span class="ico">🏋️</span><strong>FitJurnal</strong><span>Aplicație pentru antrenamente, alimentație și jurnal. Merge și pe telefon.</span></a>
+    <a class="card" href="https://vrlplescan-bit.github.io/pian/"><span class="ico">🎹</span><strong>Primele note la pian</strong><span>Lecții pentru începători la Yamaha P-45.</span></a>
+    <a class="card" href="https://vrlplescan-bit.github.io/My-site/"><span class="ico">🌐</span><strong>My-site</strong><span>Primul meu site — de aici a pornit totul.</span></a>
+  </div>
+</section>

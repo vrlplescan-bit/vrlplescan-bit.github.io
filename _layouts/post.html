@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign luni = "ianuarie,februarie,martie,aprilie,mai,iunie,iulie,august,septembrie,octombrie,noiembrie,decembrie" | split: "," %}
+{% assign m = page.date | date: "%-m" | minus: 1 %}
+<article class="articol">
+  <p class="meta">{{ page.date | date: "%-d" }} {{ luni[m] }} {{ page.date | date: "%Y" }}{% if page.eticheta %} · <span class="eticheta">{{ page.eticheta }}</span>{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.descriere %}<p class="sapou">{{ page.descriere }}</p>{% endif %}
+  <div class="continut">{{ content }}</div>
+  <p class="inapoi"><a href="{{ '/' | relative_url }}">← Toate articolele</a></p>
+</article>

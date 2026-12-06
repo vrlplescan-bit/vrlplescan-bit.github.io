@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.descriere | default: site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  <header class="sus">
+    <a class="marca" href="{{ '/' | relative_url }}"><span class="semn">V</span> {{ site.title }}</a>
+    <nav>
+      <a href="{{ '/' | relative_url }}#articole">Articole</a>
+      <a href="{{ '/' | relative_url }}#proiecte">Proiecte</a>
+      <a href="{{ '/despre/' | relative_url }}">Despre</a>
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer class="jos">
+    <p>© {{ 'now' | date: "%Y" }} {{ site.author }} · Construit cu Git și GitHub Pages · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+  </footer>
+</body>
+</html>
